@@ -33,3 +33,6 @@
 | --- | --- | --- | --- |
 | Q3 | How satisfied are you with fast and easy booking? | Double-barrelled and leading | How easy is it to get a seat on your preferred bus today? (1-5 scale) |
 | Q1 | Which route do you take? | Neighbour did not know exact route labels | Provide route list options plus a non-rider option |
+
+## Pilot Summary
+- Completed neighbour walkthrough in under 5 minutes and recorded consent/anonymisation rules.
