@@ -23,3 +23,11 @@ Out of scope:
 - Vehicle maintenance management
 - Driver payroll
 - Building a payment gateway
+
+## Six-Point Peer Review Checklist
+1. Problem is stated without a solution: Pass
+2. Objectives are measurable: Pass
+3. Users are named: Pass
+4. The scope boundary is clear: Pass
+5. No design words appear: Pass
+6. It can be read in one minute: Pass
