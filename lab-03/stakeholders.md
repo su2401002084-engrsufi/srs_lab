@@ -21,3 +21,7 @@
 - **Keep satisfied (High influence, Low interest):** STK-04 (high influence over fee verification with moderate day-to-day interest), STK-09 (sponsors budget and policy but only reviews milestones).
 - **Keep informed (Low/Medium influence, High/Medium interest):** STK-02 (affected by schedules with moderate influence), STK-05 (high operational interest in trips, medium influence), STK-06 (high safety interest, low formal authority), STK-07 (routine gate checks, low policy influence), STK-11 (high accessibility need, low formal authority).
 - **Monitor (Low influence, Low interest):** STK-10 (engaged mostly when maintenance is scheduled), STK-12 (external regulatory oversight without active daily involvement).
+
+## Review Notes
+- Contains 12 stakeholders (STK-01 to STK-12), including roles beyond the core pack.
+- Every stakeholder maps to exactly one quadrant with a one-line justification and matching strategy.
