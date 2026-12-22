@@ -15,3 +15,7 @@ Embedded SVG: `_assets/context.svg` (8 external entities, 14 labelled directiona
 - **Two reachable stakeholders:** Student representative (agreed to interview) and department lab coordinator (external/operational contact, agreed to interview).
 - **Expected conflicts:** Open student access versus strict lab equipment/maintenance windows; peak exam-week priority versus fair booking limits.
 - **Scope:** In scope: room/seat availability, booking, cancellation, occupancy logs, and conflict alerts. Out of scope: automated hardware door locks, billing/invoicing, and third-party calendar sync.
+
+## Verification Notes
+- Context diagram rendered to `lab-04\_assets\context.svg` with single system boundary and directional data flows.
+- Scope includes 6 in-scope, 4 out-of-scope, 3 assumptions, and 2 constraints.
